@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hệ thống AI Xây dựng Đề kiểm tra theo CV 7991/BGDĐT (2.2)",
+  "description": "Ứng dụng hỗ trợ giáo viên THCS xây dựng ma trận, bản đặc tả, đề kiểm tra và hướng dẫn chấm bám sát Công văn 7991/BGDĐT và SGK Kết nối tri thức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
